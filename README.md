@@ -41,9 +41,25 @@ python annotation_platform_v2/configure_v2.py
 python annotation_platform_v2/run_v2.py init
 ```
 
-configure_v2 交互输入数据库 URL 和管理员密码，生成权限 0600 的 config.private.json。URL 指向 photochem_annotation_v2；禁止旧库和查询参数。不要把密码写入命令行或仓库。`init` 仅用于首次建表；已有实例重启不需要重新初始化。
+configure_v2 交互输入数据库 URL 和管理员密码，生成权限 0600 的 config.private.json。URL 指向 photochem_annotation_v2；禁止旧库和查询参数。`init` 仅用于首次建表；已有实例重启不需要重新初始化。
 
 ## 启动与重启
+
+### 密钥与登录密码
+
+仓库不附带 API 密钥、数据库密码或管理员账户。部署者需要自行准备以下配置；密钥只在服务器终端输入，不上传到 GitHub。
+
+| 配置 | 用途与设置方式 |
+| --- | --- |
+| `UNIPARSER_API_KEY` | PDF 提取服务的 API 密钥，启动自动提取页面时输入。 |
+| `LLM_API_KEY` | 模型服务的 API 密钥，启动自动提取页面时输入，须与 `LLM_BASE_URL`、`LLM_MODEL` 对应。 |
+| `WORKFLOW_UI_PASSWORD` | 自动提取页面的访问密码，启动时自行设置，与标注平台密码分开。 |
+| 标注平台管理员密码 | 新数据库首次运行 `configure_v2.py` 时设置（至少 8 位），再运行 `run_v2.py init` 创建管理员，默认姓名为“管理员”。 |
+| `PLATFORM_ADMIN_PASSWORD` | 自动提取页面向标注平台投递任务时使用；启动时填写上面同一个管理员密码。 |
+
+当前网页启动脚本每次都会提示输入网页密码、两个 API 密钥和标注平台管理员密码，输入时不会显示字符。无需另外上传名为 `uniparser_key` 或 `llm_key` 的文件。
+
+如果连接的是原有数据库，管理员账户和密码沿用数据库中的记录，不需要重新注册或设置密码；更换 Conda 环境不会改变账户。`config.private.json` 需要在服务器上私下保留或重新配置。已有管理员的密码不会因为修改配置中的 `ADMIN_PASSWORD` 或再次运行 `init` 而被重置；投递任务时应输入该账户实际使用的密码。
 
 先确认 PostgreSQL 已运行。三个终端都先执行 `source /安装路径/conda.sh`，再进入仓库根目录，分别执行：
 
