@@ -1,0 +1,19 @@
+/* A quiet white interface, preserving the existing annotation workspace. */
+body:has(#app[hidden]){background:#f7f9fc;background-image:radial-gradient(ellipse at 20% 15%,#e9f0f8 0,transparent 48%)}
+#login.login{width:min(440px,92vw);margin:9vh auto;padding:38px 40px;border-radius:20px;border:1px solid #e5eaf0;box-shadow:0 20px 65px #223b5510;background:#fff}
+#login .brand{font-size:11px;font-weight:700;letter-spacing:3px;color:#416c95;margin-bottom:22px}
+#login h1{font-size:24px;letter-spacing:-.5px;margin:0 0 9px;color:#20354b}
+#login .muted{margin-bottom:22px}
+#login label{font-weight:500;color:#41546a;margin:17px 0}
+#login input:not([type=checkbox]),#login select{height:44px;border-color:#dbe3ec;border-radius:9px;padding:10px 12px;background:#fcfdff}
+#login input:focus,#login select:focus{outline:3px solid #2c75ad18;border-color:#5486af}
+#login .remember-login{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:400;margin:20px 0 5px}
+#login .remember-login input{display:inline-block;width:16px;height:16px;margin:0;accent-color:#245d86}
+#login .remember-login span{color:#8190a1;font-size:12px;margin-left:auto}
+#loginButton{height:44px;border-radius:9px;font-weight:600}
+#loginStatus:empty{display:none}#loginStatus{color:#a64632;line-height:1.6;font-size:13px}
+#prefillReportDialog{width:min(630px,92vw)}#prefillReport{max-height:55vh;overflow:auto;line-height:1.8}
+.lower{grid-template-columns:minmax(260px,38%) minmax(0,1fr)}
+@media(max-width:900px){.lower{grid-template-columns:1fr}#login.login{padding:28px}}
+#structurePane{padding-bottom:10px}#ketcherFrame{display:block;width:100%;height:540px;min-height:420px;background:white;border-block:1px solid #dde4eb}#rdkitCurrent{display:block;max-width:100%;height:150px;object-fit:contain;margin:auto}#editorSmiles{width:100%;font-family:monospace}#structurePane .actions{flex-wrap:wrap}.expandedStructure{position:fixed;inset:5vh 5vw;z-index:90;background:white;border:1px solid #ccd6df;border-radius:12px;box-shadow:0 0 0 100vmax #24354755}.expandedStructure #ketcherFrame{height:58vh}#structureStatus{margin:0;padding:10px 14px}
+#moleculeSourceDialog{width:min(1000px,94vw)}

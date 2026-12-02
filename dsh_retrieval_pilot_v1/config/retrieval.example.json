@@ -1,0 +1,14 @@
+{
+  "database_path": "outputs/chroma",
+  "catalog_path": "data/catalog.json",
+  "embedding": {
+    "model_id": "intfloat/multilingual-e5-small",
+    "path": "models/intfloat__multilingual-e5-small",
+    "query_prefix": "query: ",
+    "passage_prefix": "passage: "
+  },
+  "reranker": {
+    "model_id": "BAAI/bge-reranker-base",
+    "path": "models/BAAI__bge-reranker-base"
+  }
+}

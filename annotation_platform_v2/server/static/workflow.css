@@ -1,0 +1,37 @@
+.danger{color:#ae3434!important}
+#pageView{padding:12px;background:white}
+.pageControls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px;font-size:12px}
+#pageImage{display:block;width:100%;height:auto;border:1px solid #edf0f5}
+#pageImage.cropping{cursor:crosshair;touch-action:none}
+.moleculeActions{display:flex;gap:4px;flex-wrap:wrap;margin-top:8px}
+.moleculeActions button{padding:4px;font-size:11px}
+.selectedStructure{width:140px;height:85px;object-fit:contain;display:block;background:white}
+.prefilled{border-color:#3d8d80;background:#f4faf8}
+#prefillInfo{border:1px solid #dfe5ed;padding:10px;margin:12px 0;border-radius:8px;font-size:12px}
+#prefillInfo input{width:auto;display:inline}
+#prefillSource{max-height:180px;overflow:auto}
+#batchTools{display:grid;gap:6px;margin:10px 0}
+#batchTools[hidden]{display:none}
+#batchTools input,#tasks input[type=checkbox]{width:auto}
+#tasks input[type=checkbox]{margin-right:8px}
+#sourceExtract{padding:18px;overflow:auto;max-height:65vh}
+#sourceExtract[hidden]{display:none}
+#sourceExtract img{max-width:100%;height:auto}
+#sourceExtract table{border-collapse:collapse;width:100%}
+#sourceExtract td,#sourceExtract th{border:1px solid #ddd;padding:7px}
+/* Whole-table task and child reaction blocks. */
+#reactionBlocks{padding:12px;border:1px solid #d9e0e6;border-radius:8px;margin:12px 0;background:#fafbfc}
+#reactionList{display:grid;gap:6px;margin-top:10px;max-height:220px;overflow:auto}
+.reactionBlock{display:flex;gap:6px;padding:6px;border:1px solid #e1e5e9;border-radius:6px;background:white}
+.reactionBlock.selected{border-color:#245d86;background:#eef5fa}
+.reactionBlock [data-open-row]{flex:1;text-align:left}
+#recordLabelWrap{display:block;margin:10px 0}
+#recordLabelWrap[hidden],#reactionBlocks[hidden],#fields[hidden]{display:none}
+
+/* v10: visible SMILES and preview controls for every component. */
+.structureControls{display:flex;align-items:flex-end;gap:8px;margin:10px 0;flex-wrap:wrap}
+.structureControls .currentSmiles{flex:1;min-width:180px;margin:0}
+.structureControls .previewStructure{white-space:nowrap;margin-bottom:0}
+.originalStructure{margin:8px 0;font-size:12px;color:#64748b}
+.originalStructure code{display:block;overflow-wrap:anywhere;margin-top:6px}
+.structureEditor textarea{min-height:65px;width:100%;box-sizing:border-box}

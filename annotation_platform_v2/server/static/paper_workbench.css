@@ -1,0 +1,33 @@
+/* Layout only: no changes to task data, authorization, or validation. */
+body.paper-workbench{background:#f5f5fa;color:#33364b;font-family:Inter,-apple-system,"PingFang SC",sans-serif}
+.paper-workbench header{height:60px;padding:0 20px;gap:16px;border-bottom:1px solid #e8e6f0}
+.paper-workbench header b{color:#5545a2;font-size:14px;letter-spacing:0}.paper-workbench header b span{display:none}
+.workbench-home{white-space:nowrap;color:#6354ad}.workspace-version{color:#8a849e;font-size:12px}
+.paper-workbench .shell{--left:26%;--right:37%;height:calc(100vh - 60px);display:grid;grid-template-columns:minmax(240px,var(--left)) 8px minmax(280px,1fr) 8px minmax(320px,var(--right));padding:12px;gap:0;overflow:auto}
+.wb-left,.wb-middle,.wb-right{min-width:0;min-height:0;background:white;border:1px solid #e3e0ed;border-radius:8px;display:flex;flex-direction:column;overflow:hidden}
+.wb-heading{padding:15px 16px;background:#faf9fd;border-bottom:1px solid #e8e5ef;color:#58488e;font-size:13px;font-weight:600;flex-shrink:0}
+.wb-divider{cursor:col-resize;background:transparent;position:relative;touch-action:none}.wb-divider:after{content:"";position:absolute;top:44%;left:3px;height:45px;width:2px;background:#ccc6df;border-radius:2px}.wb-divider:hover,.wb-divider:focus{background:#e4def2;outline:none}.wb-resizing iframe{pointer-events:none}.wb-resizing{user-select:none;cursor:col-resize}
+.paper-workbench aside{padding:10px 12px;border:0;max-height:29vh;overflow:auto}.wb-task-section{flex-shrink:0;border-bottom:1px solid #e8e5ef}.wb-task-section summary{padding:12px 14px;font-size:12px;cursor:pointer;color:#6a607e}
+.paper-workbench aside h3{display:none}.paper-workbench #adminActions,.paper-workbench #adminExports{display:none!important}
+.paper-workbench .task{border-radius:5px;padding:10px;margin-top:6px;font-size:12px}.paper-workbench .task.active{border-color:#a898d3;background:#f3effb}.paper-workbench .task small{font-size:11px}
+.paper-workbench .molecules{flex:1;min-height:0;border:0;border-radius:0;overflow:auto}.paper-workbench #cards{grid-template-columns:repeat(auto-fill,minmax(115px,1fr));padding:10px;gap:8px}.paper-workbench .card{border-radius:5px}.paper-workbench .card img{height:105px}
+.paper-workbench .source{border:0;border-radius:0;display:flex;flex-direction:column;flex:1;min-height:0;overflow:hidden}.paper-workbench .source>.bar{flex-shrink:0;flex-wrap:wrap}.paper-workbench #title{line-height:1.5;font-size:12px;max-height:64px;overflow:auto}
+.paper-workbench #sourceBody{flex:1;height:auto!important;max-height:none;min-height:0;resize:none;overflow:auto;background:#efedf4}.paper-workbench #pageView{padding:0!important}.paper-workbench .pageControls{position:sticky;top:0;z-index:5;background:#fff;padding:8px;display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid #e6e1ef}.paper-workbench .pageControls>span:last-of-type{font-size:11px}.paper-workbench #linkedSourceStage{margin:12px auto;background:white}.paper-workbench #pdf{height:100%;min-height:500px}.paper-workbench #markdown{background:white;padding:18px}
+.paper-workbench .editor{flex:1;min-height:0;border:0;border-radius:0;overflow:auto;padding:0 16px 20px}.paper-workbench .editor>.bar{position:sticky;top:0;z-index:6;margin:0 -16px;background:white;border-bottom:1px solid #e8e5ef}.paper-workbench #entryTitle{color:#53457e}
+.paper-workbench .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}.paper-workbench .component{background:#faf9fc;border:1px solid #e8e4ef;border-radius:6px}.paper-workbench button.primary{background:#7561b3;border-color:#7561b3}.paper-workbench button{border-radius:5px}.paper-workbench input,.paper-workbench select,.paper-workbench textarea{border-color:#dfdbe8;border-radius:5px;font-size:12px}.paper-workbench .bar{padding:10px;gap:6px;flex-wrap:wrap}
+.paper-workbench #editActions{position:sticky;bottom:-20px;z-index:7;background:#fff;padding:12px 0;margin:12px 0 0;border-top:1px solid #e8e5ef}.paper-workbench #reviewActions{padding:12px;background:#f6f3fb;border-radius:6px}.paper-workbench #status{color:#78639e;font-size:12px}.paper-workbench #sourceSelection{background:#faf8ff}
+.paper-workbench .expandedStructure{position:fixed!important;inset:70px 8vw 20px!important;z-index:40!important;border:1px solid #c5b9dc;box-shadow:0 20px 80px #31234b33;background:white}
+@media(max-width:1050px){.paper-workbench .shell{grid-template-columns:250px 8px 370px 8px 400px}.workspace-version{display:none}}
+/* List → detail, without replacing existing form fields or persistence handlers. */
+.paper-workbench .rd-list #fields,.paper-workbench .rd-list #prefillSource,.paper-workbench .rd-list #recordLabelWrap{display:none!important}
+.paper-workbench .rd-detail #reactionList{display:none}
+.paper-workbench .rd-detail #reactionBlocks .row>b{display:none}
+.rd-nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:12px;background:#f4f2fc;border-bottom:1px solid #ded9ed}
+.rd-nav strong{flex:1}.rd-viewer{margin:12px;padding:12px;border:1px solid #ded9ed;border-radius:10px;background:white}.rd-viewer select{width:100%;margin:8px 0}.rd-viewer img{width:100%;max-height:280px;object-fit:contain}.rd-viewer canvas{width:100%;background:#f8fafc;touch-action:none;border-radius:8px}.rd-viewer p{font-size:12px;color:#64748b;line-height:1.6}.rd-viewer input[type=checkbox]{width:auto}.paper-workbench .reactionBlock{padding:12px;margin:8px 0;border:1px solid #e1dfeb;border-radius:10px}.paper-workbench .reactionBlock [data-open-row]{flex:1;text-align:left;min-height:54px;background:#faf9ff}.rd-nav[hidden],.rd-viewer[hidden]{display:none!important}
+/* Right-side structure editing; the PDF stays available alongside it. */
+.paper-workbench #structurePane{padding:12px;border:1px solid #d9cfee;background:#faf8ff;border-radius:8px;margin:12px 0}
+.paper-workbench #structurePane[hidden],.paper-workbench .reactionBlock[hidden],.wb-reaction-filter[hidden]{display:none!important}
+.paper-workbench #structurePane #ketcherFrame{display:block;width:100%;height:470px;border:1px solid #ded9eb;background:white}
+.paper-workbench #structurePane #rdkitCurrent{max-height:120px;width:100%;object-fit:contain}
+.paper-workbench #structurePane.wb-wide{position:fixed;z-index:60;top:72px;right:16px;bottom:16px;width:min(700px,55vw);overflow:auto;box-shadow:0 15px 60px #31234b44;margin:0}
+.wb-reaction-filter{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:10px;background:#f2edfc;border:1px solid #dbd0ed;border-radius:6px;margin:8px 0;font-size:12px}

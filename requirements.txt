@@ -1,0 +1,4 @@
+-r annotation_platform_v2/server/requirements.txt
+-r uniparser_annotation_pilot_v1/requirements.txt
+-r dsh_postgres_v1/requirements-pg.txt
+-r dsh_retrieval_pilot_v1/requirements.txt
